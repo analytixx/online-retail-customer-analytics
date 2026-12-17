@@ -13,7 +13,7 @@ An end-to-end **Data & Business Analytics** project analyzing **541,909** raw tr
 * **Core Retention Base:** **Champions + Loyal Customers** combined are **39.7%** of customers (**1,721**) but account for **80.9%** of total revenue (**£7.19M**)—confirming a classic Pareto distribution.
 * **Immediate Win-Back Opportunity:** **Can't Lose Them** is only **3.9%** of buyers (**168** customers) with an average spend of **£2,205**, making them the highest-ROI target for urgent reactivation campaigns (**£370K** at risk).
 * **Dormant Volume:** **Hibernating / Lost** is the largest group by headcount (**24.6%**, **1,065** buyers) but contributes only **5.8%** of revenue (**£518K**) after averaging **218 days** since their last order.
-* **Geographic Skew:** The **United Kingdom** drives **82.0%** of net revenue (**£7.29M** across **16,649** orders), while international wholesale markets like the **Netherlands** (**£3,005** AOV) and **Australia** (**£2,429** AOV) show much higher average order values than the UK (**£438** AOV)[cite: 4].
+* **Geographic Skew:** The **United Kingdom** drives **82.0%** of net revenue (**£7.29M** across **16,649** orders), while international wholesale markets like the **Netherlands** (**£3,005** AOV) and **Australia** (**£2,429** AOV) show much higher average order values than the UK (**£438** AOV)
 
 ---
 
@@ -35,7 +35,7 @@ An end-to-end **Data & Business Analytics** project analyzing **541,909** raw tr
 ### 1. Data Cleaning & Revenue Caveat
 * Raw dataset: **541,909** rows (Dec 2010 – Dec 2011).
 * Removed **5,268** duplicate rows, **135,080** rows with missing `CustomerID`, **1,454** rows with missing `Description`, and **9,288** cancelled invoices (`C` prefix / negative quantities or prices).
-* **Revenue Caveat:** The reported **£8.89M** net revenue and **18,536** unique orders reflect **only the 392,732 cleaned, customer-identified rows (~72.5% of raw data)**. Guest/unidentified transactions without a `CustomerID` are excluded so customer-level RFM metrics stay consistent[cite: 4].
+* **Revenue Caveat:** The reported **£8.89M** net revenue and **18,536** unique orders reflect **only the 392,732 cleaned, customer-identified rows (~72.5% of raw data)**. Guest/unidentified transactions without a `CustomerID` are excluded so customer-level RFM metrics stay consistent
 
 ### 2. RFM Scoring & Snapshot Date
 * **Snapshot / Reference Date:** `2011-12-10` (1 day after the latest transaction).
@@ -55,7 +55,7 @@ Rules are evaluated in order:
 | **Hibernating / Lost** | All remaining combinations | Low-cost quarterly reactivation emails |
 
 ### 4. Inferred Product Categories (Note)
-The raw UCI dataset has no category column. Categories in this project are **keyword-inferred from product `Description`** using rule-based matching (*Bags & Luggage, Christmas & Holiday, Home Decor & Lighting, Kitchen & Dining, Toys/Crafts & Gifts, Storage & Organization*). **35.0%** of revenue falls into `Other/Uncategorized` and is kept visible for transparency[cite: 4].
+The raw UCI dataset has no category column. Categories in this project are **keyword-inferred from product `Description`** using rule-based matching (*Bags & Luggage, Christmas & Holiday, Home Decor & Lighting, Kitchen & Dining, Toys/Crafts & Gifts, Storage & Organization*). **35.0%** of revenue falls into `Other/Uncategorized` and is kept visible for transparency
 
 ---
 
