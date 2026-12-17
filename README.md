@@ -18,9 +18,15 @@ An end-to-end **Data & Business Analytics** project analyzing **541,909** raw tr
 ---
 
 ## Dashboard Preview
-<!-- Upload 2 screenshots to your repo (e.g., inside an assets/ folder) and update the filenames below -->
-![Business Overview](assets/page1_overview.png)
-![Customer RFM Explorer](assets/page2_rfm.png)
+
+### Page 1: Business Overview
+![Business Overview - KPIs & Monthly Trends](assets/Business%20Overview-2.png)
+![Business Overview - Geographic & Category Share](assets/Business%20Overview-1.png)
+
+### Page 2: Customer RFM Explorer
+![Customer RFM Explorer - Cohort & Scores](assets/Customer%20RMF-1.png)
+![Customer RFM Explorer - Profile & Category Share](assets/Customer%20RMF-2.png)
+![Customer RFM Explorer - Top Products](assets/Customer%20RMF-3.png)
 
 ---
 
