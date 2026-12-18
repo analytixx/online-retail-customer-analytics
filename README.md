@@ -20,8 +20,8 @@ An end-to-end **Data & Business Analytics** project analyzing **541,909** raw tr
 ## Dashboard Preview
 
 ### Page 1: Business Overview
-![Business Overview - KPIs & Monthly Trends](assets/Business%20Overview-2.png)
-![Business Overview - Geographic & Category Share](assets/Business%20Overview-1.png)
+![Business Overview - KPIs & Monthly Trends](assets/Business%20Overview-1.png)
+![Business Overview - Geographic & Category Share](assets/Business%20Overview-2.png)
 
 ### Page 2: Customer RFM Explorer
 ![Customer RFM Explorer - Cohort & Scores](assets/Customer%20RMF-1.png)
