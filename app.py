@@ -45,9 +45,9 @@ if page == "Page 1: Business Overview":
 
     # Metric Rows
     col1, col2, col3, col4 = st.columns(4)
-    col1.metric("Total Net Revenue", f"${total_rev:,.2f}")
+    col1.metric("Total Net Revenue", f"£{total_rev:,.2f}")
     col2.metric("Active Customers", f"{total_cust:,}")
-    col3.metric("Average Order Value (AOV)", f"${overall_aov:.2f}")
+    col3.metric("Average Order Value (AOV)", f"£{overall_aov:.2f}")
     col4.metric("Estimated Return Rate", f"{return_rate_est}%")
 
     st.write("--- ")
@@ -64,7 +64,7 @@ if page == "Page 1: Business Overview":
         monthly_trends,
         x='YearMonth',
         y='Revenue',
-        title='Monthly Net Revenue Performance ($)',
+        title='Monthly Net Revenue Performance (£)',
         markers=True,
         color_discrete_sequence=['#4B0082']
     )
@@ -125,7 +125,7 @@ elif page == "Page 2: Customer RFM Profiles":
         'Loyal Customers': "🚀 **Retention Campaign:** Cross-sell accessories and home essentials. Offer loyalty multipliers to incentivize higher frequency.",
         'Potential Loyalists': "🎁 **Upsell Focus:** Recommend bundle discounts or present a time-sensitive second-purchase discount voucher.",
         'New Customers': "✉️ **Nurture Sequence:** Deliver an engaging product guide, ask for feedback, and offer a small direct discount on their next checkout.",
-        'At Risk': "🚨 **Win-Back Alert:** Send a 'We Miss You' customized dynamic discount code (e.g., $15 off on their next purchase).",
+        'At Risk': "🚨 **Win-Back Alert:** Send a 'We Miss You' customized dynamic discount code (e.g., £15 off on their next purchase).",
         "Can't Lose Them": "⚠️ **Emergency Rescue:** Offer high-value vouchers, direct surveys, or personal outreach before they completely churn.",
         'Hibernating / Lost': "📉 **Low Cost Reactivation:** Keep them on low-cost quarterly reactivation email newsletter queues. Avoid targeted ads budget."
     }
@@ -161,9 +161,9 @@ elif page == "Page 2: Customer RFM Profiles":
         tx_count = cust_rfm['Frequency']
         cust_aov = total_spend / tx_count if tx_count > 0 else 0
 
-        st.write(f"💰 **Total Lifetime Spend:** ${total_spend:,.2f}")
+        st.write(f"💰 **Total Lifetime Spend:** £{total_spend:,.2f}")
         st.write(f"🛒 **Total Transaction Count:** {tx_count} orders")
-        st.write(f"💳 **Calculated Customer AOV:** ${cust_aov:.2f}")
+        st.write(f"💳 **Calculated Customer AOV:** £{cust_aov:.2f}")
 
     st.write("--- ")
 
